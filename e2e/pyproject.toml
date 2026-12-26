@@ -4,8 +4,8 @@ version = "0.1.0"
 description = "End-to-end and adversarial tests for mcpsum"
 requires-python = ">=3.12"
 dependencies = [
-    "mcp==2.3.0",
-    "pytest==9.1.1",
+    "mcp==2.4.0",
+    "pytest==9.2.0",
 ]
 
 [tool.uv]
